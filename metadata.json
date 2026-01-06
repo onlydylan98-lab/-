@@ -1,0 +1,5 @@
+{
+  "name": "Dragon & Tiger Alpha (龙虎榜分析)",
+  "description": "利用 Gemini 和 Google 搜索分析中国龙虎榜数据，预测市场趋势并识别潜在强势股的 AI 股票分析助手。",
+  "requestFramePermissions": []
+}
